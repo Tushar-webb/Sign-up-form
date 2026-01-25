@@ -1,0 +1,125 @@
+html {
+    font-size: 16px;
+    /* use rem for font-size and px for everything else and vh vw vmin vmax are less commonly used */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif, serif, monospace;
+    font-size: 1rem;
+}
+
+input:focus{
+    outline: none;
+    border: 2px solid blue;
+}
+
+.mainContainer {
+    display: flex;
+    height: 100vh;
+    margin: 0px 50px;
+
+    .leftContent {
+        width: 700px;
+        background-image: url("./background.jpg");
+        background-size: cover;
+        background-position: center;
+        text-align: center;
+        color: white;
+
+        .logoAndName {
+            margin: 150px 0px;
+            font-size: 5rem;
+            font-family: "Caesar Dressing", system-ui, sans-serif;
+            font-weight: 100;
+            background-color: black;
+            opacity: 0.6;
+
+            img {
+                height: 100px;
+            }
+        }
+
+        .credit {
+            margin-top: 300px;
+            background-color: black;
+            opacity: 0.6;
+
+            span {
+                text-decoration: underline;
+            }
+        }
+
+    }
+
+    .rightContent {
+        display: flex;
+        flex-direction: column;
+
+        div {
+            flex-grow: 1;
+        }
+
+        .firstRightContentDiv {
+            padding: 0px 20px;
+            align-content: flex-end;
+            font-size: 1rem;
+            font-weight: bolder;
+            background-color: rgb(255, 255, 216);
+
+            .thirdPara {
+                line-height: 3;
+                padding-bottom: 20px;
+            }
+        }
+
+        .secondRightContentDiv {
+            padding: 20px;
+            box-shadow: 0px -5px 10px rgb(0, 0, 0);
+
+            .letsDoThis {
+                font-weight: bolder;
+            }
+
+            .naam {
+                display: flex;
+                margin: 10px 0px;
+            }
+
+            .emailAndPhno {
+                display: flex;
+                margin: 10px 0px;
+            }
+
+            .passwords {
+                display: flex;
+                margin: 10px 0px;
+            }
+        }
+
+        .thirdRightContentDiv {
+            background-color: rgb(255, 255, 216);
+            box-shadow: 0px -5px 10px rgb(0, 0, 0);
+            padding: 20px;
+
+            button {
+                padding: 4px 20px;
+                font-weight: 300;
+                border-radius: 6px;
+                background-color: rgb(98, 98, 255);
+                color: white;
+            }
+
+            .loginQuestion {
+                margin-top: 20px;
+
+                span {
+                    color: blue;
+                    font-weight: 300;
+                }
+            }
+        }
+    }
+}
